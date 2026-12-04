@@ -43,12 +43,10 @@ html, body {
   line-height: 1.5;
   font-size: 14px;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
   width: 100%;
 }
 
 body {
-  overflow-x: hidden;
   background:
     radial-gradient(ellipse 80% 50% at 50% -20%, rgba(59, 130, 246, 0.15), transparent),
     radial-gradient(ellipse 60% 40% at 100% 80%, rgba(34, 211, 238, 0.08), transparent),
@@ -143,6 +141,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  min-width: 0;
 }
 
 /* ========== 面板通用 ========== */
@@ -152,6 +151,7 @@ body {
   border-radius: var(--radius-xl);
   padding: 20px 22px;
   box-shadow: var(--shadow-card);
+  min-width: 0;
 }
 
 .panel-header {
@@ -255,6 +255,7 @@ body {
   gap: 10px;
   padding: 16px 4px 4px;
   flex-wrap: wrap;
+  min-width: 0;
 }
 
 .action-bar .btn {
@@ -269,6 +270,7 @@ body {
   align-self: start;
   max-height: calc(100vh - 110px);
   overflow-y: auto;
+  min-width: 0;
 }
 
 .form-grid {
@@ -392,6 +394,7 @@ body {
   padding: 20px 22px;
   box-shadow: var(--shadow-card);
   overflow: hidden;
+  min-width: 0;
 }
 
 .samples-grid {
@@ -558,6 +561,7 @@ body {
   padding: 28px 32px;
   position: relative;
   overflow: hidden;
+  min-width: 0;
 }
 
 .result-hero::before {
@@ -1635,6 +1639,9 @@ body {
   padding: 16px 0;
   border-top: 1px solid var(--border-color);
   line-height: 1.6;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  min-width: 0;
 }
 
 /* ========== 模态框 ========== */
